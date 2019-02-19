@@ -21,6 +21,11 @@ GET to api/users/:id
 
 Returns the user 
 
+- Updating an user with his ID : 
+
+PUT to api/users/:id, with a body of type user : {}
+
+Returns the old version of the user.
 
 
 ## Questions : 
