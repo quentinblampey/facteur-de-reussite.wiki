@@ -9,11 +9,13 @@ Checks the database, if the user already exists, creates its profile.
 In all cases, returns an instance of user.
 
 - Getting all users : 
+
 GET to api/users
 Returns the list of users
 
 - Getting a single user by his ID:
-GET to api/users/:_id
+
+GET to api/users/:id
 Returns the user 
 
 
