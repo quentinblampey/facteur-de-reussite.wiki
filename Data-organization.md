@@ -6,7 +6,7 @@ idQ : Number
 
 body : String
 
-answers :[answer]
+answers : [Answer]
 
 personalized : Boolean
 
