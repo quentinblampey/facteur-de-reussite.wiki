@@ -22,6 +22,7 @@ Returns the user found by the given id.
 
 `POST to api/answers/:id`
 > Body : { answer, field } where answer is the chosen answer and field the field of the answered question.
+
 > Params : user id.
 
 Update the user given the chosen answer. Returns the new user.
