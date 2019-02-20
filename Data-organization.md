@@ -2,7 +2,6 @@
 
 ## Questions : 
 
-{
 idQ : Number
 
 body : String
@@ -17,12 +16,9 @@ field: String
 
 type: String
 
-}
-
 
 ## Answers : 
 
-{
 idQ : Number
 
 body : String
@@ -32,12 +28,10 @@ reaction : String
 breakPoint : Boolean
 
 detail : String
-}
 
 
 ## Users : 
 
-{
 pseudo : String
 
 currentBreak : [Number]
@@ -45,7 +39,7 @@ currentBreak : [Number]
 nextBreak : [Number]
 	
 details : {}
-}
+
 
 
 
