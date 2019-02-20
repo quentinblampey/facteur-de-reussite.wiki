@@ -17,7 +17,7 @@ Returns the user found by the given id.
 
 ## Answers :
 
-`POST to api/answers`, with a body containing { user, answer, field } where answer is the chosen answer and field the field of the answered question.
+`POST to api/answers/:id`, where id is the user id, and with a body containing { answer, field } where answer is the chosen answer and field the field of the answered question.
 
 Update the user given the chosen answer. Returns the new user.
 
