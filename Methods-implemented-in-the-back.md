@@ -23,10 +23,15 @@ Returns the user
 
 - Updating an user with his ID : 
 
-PUT to api/users/:id, with a body of type user : {}
+PUT to api/users/:id, with an user as a body.
 
 Returns the old version of the user.
 
+## Answers :
+
+- POST to api/answers, with a body containing { user, answer, field } where answer is the chosen answer and field the field of the answered question.
+
+Update the user given the chosen answer. Returns the new user.
 
 ## Questions : 
 
@@ -34,6 +39,6 @@ Returns the old version of the user.
 
 Get all the questions
 
-- GET to api/questions/ : {idQ: idQ}
+- POST to api/questions, with an user as a body.
 
-Get the question that follows a specified answer and the corresponding answers to that question.
+Get { question, isFinish, user } where isFinish is a boolean (True if there is no more question to ask yet, False otherwise), question is the new question to ask (is not isFinish) ans user the user updated.
