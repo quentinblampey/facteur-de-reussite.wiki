@@ -1,1 +1,1 @@
--
+Chat.js : This page is the page on which the user can chat with the chatbot.
