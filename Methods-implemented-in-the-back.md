@@ -23,6 +23,6 @@ Update the user given the chosen answer. Returns the new user.
 
 ## Questions : 
 
-`POST to api/questions`, with an user as a body.
+`POST to api/questions/:id` where id is the user id.
 
 Returns { question, isFinish, user } where isFinish is a boolean (true if there is no more question to ask yet, false otherwise), question is the new question to ask (is not isFinish) ans user the user updated.
