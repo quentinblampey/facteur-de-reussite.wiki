@@ -4,9 +4,10 @@
 ***
 > Test > 
 
-## Users :
+## Users
 
-`POST to api/users/initget`, with body : { pseudo }
+`POST to api/users/initget`
+> Body : { pseudo }
 
 Checks the database, if the user already exists, creates its profile.
 In all cases, returns an instance of user.
@@ -19,13 +20,13 @@ Returns the list of users.
 
 Returns the user found by the given id.
 
-## Answers :
+## Answers
 
 `POST to api/answers/:id`, where id is the user id, and with a body containing { answer, field } where answer is the chosen answer and field the field of the answered question.
 
 Update the user given the chosen answer. Returns the new user.
 
-## Questions : 
+## Questions
 
 `POST to api/questions/:id` where id is the user id.
 
