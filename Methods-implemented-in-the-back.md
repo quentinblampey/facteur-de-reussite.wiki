@@ -2,24 +2,26 @@
 
 ## Users :
 
-- Creation of a user : 
+### Test
+**Test**
+_Test_
+`Test`
+> Test > 
+***
 
-POST to api/users/initget, with body : {pseudo: "pseudo"}
+
+- POST to api/users/initget, with body : { pseudo }
 
 Checks the database, if the user already exists, creates its profile.
 In all cases, returns an instance of user.
 
-- Getting all users : 
+- GET to api/users
 
-GET to api/users
+Returns the list of users.
 
-Returns the list of users
+- GET to api/users/:id
 
-- Getting a single user by his ID:
-
-GET to api/users/:id
-
-Returns the user 
+Returns the user found by the given id.
 
 ## Answers :
 
