@@ -2,15 +2,7 @@
 
 ## Users :
 
-### Test
-**Test**
-_Test_
-`Test`
-> Test > 
-***
-
-
-- POST to api/users/initget, with body : { pseudo }
+`POST to api/users/initget`, with body : { pseudo }
 
 Checks the database, if the user already exists, creates its profile.
 In all cases, returns an instance of user.
