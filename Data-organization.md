@@ -10,7 +10,7 @@ answers : [Answer]
 
 personalized : Boolean
 
-persoBody: String[]
+persoBody: [String]
 
 field: String
 
