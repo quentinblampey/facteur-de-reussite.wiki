@@ -13,7 +13,7 @@ In all cases, returns an instance of user.
 
 Returns the list of users.
 
-`GET to api/users/:id`
+`GET to api/users/getid/:id`
 > Params : user id.
 
 Returns the user found by the given id.
