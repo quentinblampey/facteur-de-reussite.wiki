@@ -1,5 +1,9 @@
 # Accessible methods from the front : 
 
+
+***
+> Test > 
+
 ## Users :
 
 `POST to api/users/initget`, with body : { pseudo }
