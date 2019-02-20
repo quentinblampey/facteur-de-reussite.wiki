@@ -2,7 +2,7 @@
 
 ## Questions : 
 
-idQ : Number _test_
+idQ : Number
 
 body : String
 
