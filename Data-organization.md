@@ -3,21 +3,20 @@
 ## Questions : 
 
 {
-idQ : int
+idQ : Number
 
-body : string
+body : String
 
-answers : anwser[]
+answers :[answer]
 
-personalized : boolean
+personalized : Boolean
 
-persoBody: string[]
+persoBody: String[]
 
-field: string
+field: String
 
-type: string
+type: String
 
-constructBody : void -> void
 }
 
 
@@ -26,31 +25,24 @@ constructBody : void -> void
 {
 idQ : Number
 
-idPrevQ : Number
+body : String
 
-body : string
+reaction : String
 
-reaction : string
-
-breakPoint : boolean
+breakPoint : Boolean
 
 detail : String
 }
 
-## Break registration : 
-
-{
-idQ : int
-}
 
 ## Users : 
 
 {
-pseudo : string
+pseudo : String
 
-currentBreak : breakRegistration[]
+currentBreak : [Number]
 	
-nextBreak : breakRegistration[]
+nextBreak : [Number]
 	
 details : {}
 }
